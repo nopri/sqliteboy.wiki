@@ -13,7 +13,7 @@ menambahkan ke tabel yang sesuai. Walau demikian, ketika data sudah
 membesar, butuh diolah, atau pencatatan perlu diserahkan ke pihak lain 
 (yang tidak perlu mengetahui semua data), kesulitan mulai datang. Data 
 yang besar akan menjadikan operasional menjadi lebih lambat dan 
-tampilan menjadi rumit (dan mudah terjadi kecelakaan seperti tanpa     
+tampilan menjadi rumit (dan mudah terjadi kecelakaan seperti tanpa 
 sengaja menghapus baris/kolom/sel). Pengolahan mungkin membutuhkan 
 fungsi yang rumit atau bahkan macro. Proteksi data juga tidaklah mudah 
 untuk diterapkan. 
@@ -27,7 +27,7 @@ tidak semua data perlu ditampilkan sekaligus. Pengolahan data juga dapat
 dipermudah menggunakan berbagai fungsi yang telah disediakan. Walau 
 demikian, ketika Anda membutuhkan akses data entri dari web 
 (menggunakan komputer, tablet, atau ponsel), maka sekali lagi, 
-kesulitan mulai datang. Microsoft Access atau Libre Office Base perlu  
+kesulitan mulai datang. Microsoft Access atau Libre Office Base perlu 
 diinstall ke komputer, agar solusi data entri bisa digunakan. 
 
 Membangun sendiri program data entri berbasis web juga tentu bisa 
@@ -58,11 +58,11 @@ SQLite dan SQLiteBoy
 Sesuai namanya, SQLiteBoy (https://github.com/nopri/sqliteboy)         
 bekerja dengan database SQLite (http://www.sqlite.org), sebuah database 
 satu file (tidak membutuhkan server) yang kaya fitur dan cepat.        
-Kunjungilah situs SQLite untuk informasi selengkapnya. Pustaka python  
+Kunjungilah situs SQLite untuk informasi selengkapnya. Pustaka python 
 untuk SQLite telah disertakan ke dalam python versi 2.5. 
 
 SQLiteBoy juga dapat berfungsi sebagai manager atau client berbasis 
-web untuk database SQLite Anda. Apabila menggunakan SQLiteBoy sebagai  
+web untuk database SQLite Anda. Apabila menggunakan SQLiteBoy sebagai 
 manager untuk database SQLite, Anda akan mendapatkan bonus berupa 
 berbagai user-defined function (UDF) tambahan, di luar yang telah      
 disediakan oleh SQLite. Hadirnya UDF ini, tidak akan memodifikasi 
@@ -95,9 +95,9 @@ entri), report dan lainnya yang akan kita bahas berikut.
 
 Extended feature
 =====
-Extended feature sepenuhnya optional dan dapat diaktifkan atau         
+Extended feature sepenuhnya optional dan dapat diaktifkan atau 
 dinonaktifkan oleh Anda. Apabila diaktifkan, maka SATU tabel tambahan 
-akan dibuat: _sqliteboy_. Anda dapat menghapus tabel ini, dan extended 
+akan dibuat: \_sqliteboy\_. Anda dapat menghapus tabel ini, dan extended 
 feature akan dinonaktifkan. 
 
 Semua pengaturan user, host yang diijinkan untuk akses, form, report 
@@ -146,7 +146,7 @@ ini dikembangkan).
 
 - Create: membuat tabel dengan cara mudah. Untuk setiap kolom, Anda 
 bisa menentukan tipe, nilai default dan apakah merupakan primary key. 
-Nilai default bisa konstan ataupun non-konstan (seperti current_time,  
+Nilai default bisa konstan ataupun non-konstan (seperti current_time, 
 current_timestamp). Jumlah primary key bisa lebih dari satu.  
 
 - Query: menjalankan perintah SQL. Output dari perintah akan 
@@ -277,7 +277,7 @@ halnya pada form, yang dibahas sebelumnya: dapat dibaca saja
 (readonly), telah terisi nilai tertentu (default), bebas diisi atau 
 user harus memilih (dalam bentuk combo box) dan lainnya. 
 
-Sama seperti pada form, apabila user harus memilih, maka sumber data   
+Sama seperti pada form, apabila user harus memilih, maka sumber data 
 dapat berupa nilai statik (python list) ataupun berupa hasil query. 
 Nilai default juga dapat berupa nilai statik ataupun hasil dari 
 pemanggilan fungsi.
@@ -294,7 +294,7 @@ diinput oleh user.
 Hasil dari query merupakan isi laporan. Dan, kita bebas untuk 
 menentukan urutan kolom dalam laporan. 
 
-Seperti pada form, kita bisa membatasi user mana saja yang boleh       
+Seperti pada form, kita bisa membatasi user mana saja yang boleh 
 menjalankan suatu report, dengan pengaturan keamanan sederhana. 
 
 Saat ini, format output report adalah HTML. Namun, di masa depan, mari 
