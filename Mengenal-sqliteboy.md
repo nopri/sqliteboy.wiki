@@ -57,7 +57,7 @@ SQLite dan SQLiteBoy
 =====
 Sesuai namanya, SQLiteBoy (https://github.com/nopri/sqliteboy) 
 bekerja dengan database SQLite (http://www.sqlite.org), sebuah database 
-satu file (tidak membutuhkan server) yang kaya fitur dan cepat.        
+satu file (tidak membutuhkan server) yang kaya fitur dan cepat. 
 Kunjungilah situs SQLite untuk informasi selengkapnya. Pustaka python 
 untuk SQLite telah disertakan ke dalam python versi 2.5. 
 
@@ -66,7 +66,7 @@ web untuk database SQLite Anda. Apabila menggunakan SQLiteBoy sebagai
 manager untuk database SQLite, Anda akan mendapatkan bonus berupa 
 berbagai user-defined function (UDF) tambahan, di luar yang telah 
 disediakan oleh SQLite. Hadirnya UDF ini, tidak akan memodifikasi 
-database yang telah ada sebelumnya. SQLiteBoy tidak akan memodifikasi  
+database yang telah ada sebelumnya. SQLiteBoy tidak akan memodifikasi 
 atau menambahkan apapun ke dalam database, tanpa sepengetahuan Anda.    
 
 
