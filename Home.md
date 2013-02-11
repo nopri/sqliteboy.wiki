@@ -1,6 +1,6 @@
 Welcome to the sqliteboy wiki!
 
-[sqliteboy introduction (Bahasa Indonesia)](sqliteboy-intro-id)
+[sqliteboy introduction (Bahasa Indonesia)](wiki/Mengenal-sqliteboy)
 
 ***
 
