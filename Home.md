@@ -1,5 +1,9 @@
 Welcome to the sqliteboy wiki!
 
+[sqliteboy introduction (Bahasa Indonesia)](sqliteboy-intro-id)
+
+***
+
 Screenshots
 
 ***
