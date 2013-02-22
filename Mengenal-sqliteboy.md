@@ -45,7 +45,9 @@ kebutuhan yang spesifik.
 Tapi, barangkali Anda ingin memberikan kesempatan kepada SQLiteBoy. 
 Apabila Anda menggunakan Windows, Anda bisa gunakan aplikasi 
 standalone / portable / yang dapat dijalankan dari USB Flash Disk: 
-http://tedut.com/sqliteboy.exe (ukuran file +/- 4 MB).
+http://tedut.com/sqliteboy.exe (satu file program +/- 4 MB; tidak ada 
+instalasi apapun yang perlu dilakukan di sistem Anda; dapat dijalankan 
+oleh user biasa). 
 
 Ketika dijalankan, SQLiteBoy akan membuat database baru (atau membuka 
 database yang sudah ada), kemudian menjalankan fungsi web server (port 
@@ -54,7 +56,7 @@ web browser (komputer, tablet, ponsel) dari manapun Anda terhubung.
 
 Apabila Anda memilih untuk menjalankan dari source code, maka Anda 
 hanya membutuhkan python 2.x (versi 2.6 atau yang lebih baru), dan 
-satu pustaka kecil (web.py, python murni, http://webpy.org) terinstall 
+satu pustaka tambahan (web.py, python murni, http://webpy.org) terinstall 
 di sistem. SQLiteBoy hanya terdiri dari satu file script python. Python 
 sendiri tersedia untuk Windows, Mac dan Linux. Bahkan, di kedua sistem 
 yang disebutkan terakhir, python umumnya telah tersedia secara default.
@@ -404,7 +406,7 @@ Open Source
 SQLiteBoy merupakan program yang dilisensikan GPL dan oleh karenanya 
 merupakan program free/open source. Anda dapat berkontribusi dalam 
 bentuk apapun, termasuk kode, dokumentasi, translasi, ide, permintaan 
-dan dana. 
+atau dana. 
 
 
 Dukungan Komersial
