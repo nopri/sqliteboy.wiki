@@ -7,7 +7,7 @@ Anda mungkin ingin mencatatkan kode barang, nomor surat jalan dari
 supplier, jumlah barang masuk dan berbagai informasi lainnya. 
 
 Cara yang mudah barangkali menggunakan spreadsheet seperti Microsoft 
-Excel atau Libre Office Calc. Anda dapat membuat tabel master barang, 
+Excel atau OpenOffice Calc. Anda dapat membuat tabel master barang, 
 kemudian tabel keluar masuk barang. Untuk setiap aktifitas, Anda cukup 
 menambahkan ke tabel yang sesuai. Walau demikian, ketika data sudah 
 membesar, butuh diolah, atau pencatatan perlu diserahkan ke pihak lain 
@@ -19,7 +19,7 @@ fungsi yang rumit atau bahkan macro. Proteksi data juga tidaklah mudah
 untuk diterapkan. 
 
 Anda mungkin dapat berpindah ke solusi lain seperti Microsoft Access 
-atau Libre Office Base, yang lebih cocok. Tabel master dan keluar masuk 
+atau OpenOffice Base, yang lebih cocok. Tabel master dan keluar masuk 
 barang dapat dibuat. Form untuk data entri juga dapat dibangun. 
 Anda juga dapat mengimplementasikan proteksi data tertentu. 
 Operasional tidak lagi lambat dan tampilan tidak lagi rumit, karena 
@@ -27,30 +27,37 @@ tidak semua data perlu ditampilkan sekaligus. Pengolahan data juga dapat
 dipermudah menggunakan berbagai fungsi yang telah disediakan. Walau 
 demikian, ketika Anda membutuhkan akses data entri dari web 
 (menggunakan komputer, tablet, atau ponsel), maka sekali lagi, 
-kesulitan mulai datang. Microsoft Access atau Libre Office Base perlu 
+kesulitan mulai datang. Microsoft Access atau OpenOffice Base perlu 
 diinstall ke komputer, agar solusi data entri bisa digunakan. 
 
-Membangun sendiri program data entri berbasis web juga tentu bisa 
-menjadi solusi. Tapi, Anda bisa bayangkan kerepotan dan biaya yang 
-diperlukan. 
+Membangun sendiri program data entri berbasis web atau menggunakan 
+paket program  ERP juga tentu bisa menjadi solusi. Tapi, Anda bisa bayangkan 
+kerepotan dan biaya yang diperlukan. 
 
 Maka, di sinilah SQLiteBoy hadir. Tentu saja, program ini jauh lebih 
 sederhana dan tidak ada apa-apanya dibandingkan dengan spreadsheet dan 
 program database yang dibahas sebelumnya, yang sejujurnya, telah 
 menginspirasi hadirnya SQLiteBoy. Program ini juga lebih terbatas 
-apabila dibandingkan dengan program yang dibangun sendiri, dimana Anda 
-bebas menyesuaikan dengan kebutuhan yang spesifik. 
+apabila dibandingkan dengan program yang dibangun sendiri ataupun 
+paket program ERP, dimana Anda lebih bebas menyesuaikan dengan 
+kebutuhan yang spesifik. 
 
 Tapi, barangkali Anda ingin memberikan kesempatan kepada SQLiteBoy. 
-Anda hanya membutuhkan python 2.x (versi 2.6 atau yang lebih baru), dan 
+Apabila Anda menggunakan Windows, Anda bisa gunakan aplikasi 
+standalone / portable / yang dapat dijalankan dari USB Flash Disk: 
+http://tedut.com/sqliteboy.exe (ukuran file +/- 4 MB).
+
+Ketika dijalankan, SQLiteBoy akan membuat database baru (atau membuka 
+database yang sudah ada), kemudian menjalankan fungsi web server (port 
+11738 secara default), di mana selanjutnya, Anda cukup bekerja menggunakan 
+web browser (komputer, tablet, ponsel) dari manapun Anda terhubung.
+
+Apabila Anda memilih untuk menjalankan dari source code, maka Anda 
+hanya membutuhkan python 2.x (versi 2.6 atau yang lebih baru), dan 
 satu pustaka kecil (web.py, python murni, http://webpy.org) terinstall 
-di sistem. SQLiteBoy hanya terdiri dari satu file script python, yang 
-ketika dijalankan, akan membuat database baru (atau membuka database 
-yang sudah ada), kemudian menjalankan fungsi web server (port 11738 
-secara default), di mana selanjutnya, Anda cukup bekerja menggunakan 
-web browser (komputer, tablet, ponsel). Python tersedia untuk Windows, 
-Mac dan Linux. Bahkan, di kedua sistem yang disebutkan terakhir, python 
-umumnya telah tersedia secara default.
+di sistem. SQLiteBoy hanya terdiri dari satu file script python. Python 
+sendiri tersedia untuk Windows, Mac dan Linux. Bahkan, di kedua sistem 
+yang disebutkan terakhir, python umumnya telah tersedia secara default.
 
 
 SQLite dan SQLiteBoy
@@ -375,10 +382,19 @@ semata.
 Port default untuk SQLiteBoy adalah 11738. Anda bisa menjalankan di 
 port lain, sesuai pola berikut:
 
+    sqliteboy.exe <database_file> [port]
+    
+    atau
+    
     python sqliteboy.py <database_file> [port]
 
 Contoh:
 
+    sqliteboy.exe a.db
+    sqliteboy.exe a.db 8000
+    
+    atau 
+    
     python sqliteboy.py a.db
     python sqliteboy.py a.db 8000
 
@@ -388,7 +404,7 @@ Open Source
 SQLiteBoy merupakan program yang dilisensikan GPL dan oleh karenanya 
 merupakan program free/open source. Anda dapat berkontribusi dalam 
 bentuk apapun, termasuk kode, dokumentasi, translasi, ide, permintaan 
-dan donasi. 
+dan dana. 
 
 
 Dukungan Komersial
