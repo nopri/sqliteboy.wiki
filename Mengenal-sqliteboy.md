@@ -47,7 +47,10 @@ Apabila Anda menggunakan Windows, Anda bisa gunakan aplikasi
 standalone / portable / yang dapat dijalankan dari USB Flash Disk: 
 http://tedut.com/sqliteboy.exe (satu file program +/- 4 MB; tidak ada 
 instalasi apapun yang perlu dilakukan di sistem Anda; dapat dijalankan 
-oleh user biasa). 
+oleh user biasa). Cara pakainya juga sangat mudah: cukup klik ganda 
+sqliteboy.exe dari Windows Explorer dan dialog untuk memilih file 
+database akan ditampilkan (Anda dapat membuat database baru). Tidak 
+perlu mengetikkan perintah di terminal. 
 
 Ketika dijalankan, SQLiteBoy akan membuat database baru (atau membuka 
 database yang sudah ada), kemudian menjalankan fungsi web server (port 
@@ -201,7 +204,8 @@ Extended feature: Form
 =====
 Form merupakan data entri sederhana, yang akan tersedia apabila 
 extended feature diaktifkan. Form dapat dibuat dengan sintaks berupa 
-JSON (http://www.json.org). 
+JSON (http://www.json.org). Subform sederhana juga didukung oleh 
+SQLiteBoy.
 
 Sebagaimana data entri pada umumnya, form dibangun dengan konsep 
 berupa kolom/field yang terlibat, di mana kolom/field bisa diatur agar 
@@ -222,12 +226,63 @@ pemanggilan fungsi.
 Tentu saja, kita bisa membatasi user mana saja yang boleh menjalankan 
 suatu form, dengan pengaturan keamanan sederhana. 
 
+Field pada form juga mendukung event onsave, yang memungkinkan kita untuk 
+menjalankan SQL query dan menggunakan nilainya, sebelum data form 
+disimpan. Query tersebut dapat sangat kompleks dan mengandung 
+pemanggilan fungsi bertingkat. Sebagai contoh, Anda ingin melakukan 
+kalkulasi tertentu atas input dari user dan menyimpan hasil 
+kalkulasinya.
+
+Ingin menulis ke berbagai table atau menjalankan query yang rumit 
+setelah form disimpan? Jangan khawatir karena fitur tersebut juga 
+didukung.
+
 Untuk referensi tentang kode form, kunjungilah situs web SQLiteBoy. 
-Namun, sebagai gambaran, berikut adalah contoh sintaks form:
+Namun, sebagai gambaran, berikut adalah dua contoh sintaks form:
+
+Contoh sederhana:
+
+    {
+      "title" : "My Form (Simple)",
+      "info"  : "Form Information",
+      "data"  : [
+                  {
+                    "table"     : "table1",
+                    "column"    : "a"
+                  },
+                  {
+                    "table"     : "table1",
+                    "column"    : "d"
+                  },
+                  {
+                    "table"     : "table1",
+                    "column"    : "f"
+                  }
+                ],
+      "security" : {
+                     "run" : ""
+                   }
+    }
+
+Contoh yang lebih kompleks:
 
     {
       "title" : "My Form 1",
-      "info"  : "Form Information", 
+      "info"  : "Form Information",
+      "sub"   : [
+                  "table2",
+                  "a",
+                  [5,3],
+                  [
+                    ["b", "Column B", [ ["0", "NO"], ["1", "YES"] ], "1"],
+                    ["c", "Column C", "select a, b from table1", ""]
+                  ],
+                  "My Subform"
+                ],
+      "sql2"  : [
+                  "insert into table3(a, b, c, d, e) values($a, $b, $c, $d, $e)",
+                  "insert into table4(x) values($last_insert_rowid)"
+                ],
       "data"  : [
                   {
                     "table"     : "table1",
@@ -245,8 +300,9 @@ Namun, sebagai gambaran, berikut adalah contoh sintaks form:
                   {
                     "table"     : "table1",
                     "column"    : "c",
-                    "default"   : ["sqliteboy_md5", "hello"],  
-                    "constraint": ["sqliteboy_len", 1, "= 32", ""]
+                    "default"   : ["sqliteboy_md5", "hello"],
+                    "constraint": ["sqliteboy_len", 1, "= 32", ""],
+                    "onsave"    : "select sqliteboy_upper($value) as onsave"
                   },
                   {
                     "table"     : "table1",
@@ -261,15 +317,19 @@ Namun, sebagai gambaran, berikut adalah contoh sintaks form:
                     "label"     : "e (correct larger than 100)",
                     "required"  : 1,
                     "constraint": ["sqliteboy_as_integer", 1, "> 100", "must be larger than 100"]
+                  },
+                  {
+                    "table"     : "table1",
+                    "column"    : "f"
                   }
                 ],
-
+      "message"  : ["unknown result", "zero result", "success: $result"],
       "security" : {
                      "run" : ""
                    }
     }
 
-Contoh screenshot dari form tersebut adalah:
+Contoh screenshot dari form yang kedua adalah:
 [[shot/x_form_run.png|frame|width=750px|alt=Form Run (Extended)]]
 
 
@@ -314,7 +374,7 @@ Namun, sebagai gambaran, berikut adalah contoh sintaks report:
 
     {
       "title" : "My Report",
-      "info"  : "Report Information", 
+      "info"  : "Report Information",
       "header": ["column a of table1", "e"],
       "sql"   : "select a.a as 'column a of table1', a.e from table1 a where a.a = $input_a_a and a.e > $a_e",
       "data"  : [
@@ -330,7 +390,6 @@ Namun, sebagai gambaran, berikut adalah contoh sintaks report:
                     "constraint": ["sqliteboy_as_integer", 1, "> 0", "e must be integer"]
                   }
                 ],
-
       "security" : {
                      "run" : ""
                    }
