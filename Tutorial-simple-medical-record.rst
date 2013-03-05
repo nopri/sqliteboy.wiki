@@ -1,4 +1,4 @@
-Tutorial
+Tutorial: Simple Medical Record using SQLiteBoy
+======================================================================
 
-.. image: /shot/home.png
-   :width: 850px
+[[shot/home.png|frame|width=750px|alt=Home]]
