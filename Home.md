@@ -1,6 +1,7 @@
 Welcome to the sqliteboy wiki!
 
 [Mengenal sqliteboy (intro to sqliteboy in Bahasa Indonesia)](wiki/Mengenal-sqliteboy)
+[Tutorial: Simple Medical Record](wiki/Tutorial-simple-medical-record)
 
 ***
 
