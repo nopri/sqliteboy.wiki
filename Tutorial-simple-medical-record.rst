@@ -56,102 +56,108 @@ forms and reports should be run by standard user (created in last step).
 
    - form name: registration
    
-   - code::
+   - code:
 
-    {
-          "title" : "Patient Registration",
-          "data"  : [
-                      {
-                        "table"     : "patients",
-                        "column"    : "first_name",
-                        "label"     : "First Name",
-                        "required"  : 1
-                      },
-                      {
-                        "table"     : "patients",
-                        "column"    : "last_name",
-                        "label"     : "Last Name",
-                        "required"  : 1
-                      },
-                      {
-                        "table"     : "patients",
-                        "column"    : "date_of_birth",
-                        "label"     : "Date of Birth (YYYY-MM-DD)",
-                        "required"  : 1
-                      },
-                      {
-                        "table"     : "patients",
-                        "column"    : "image",
-                        "label"     : "Photo/Image"
-                      },
-                      {
-                        "table"     : "patients",
-                        "column"    : "note",
-                        "label"     : "Note"
-                      }
-                    ],
-          "security" : {
-                         "run" : ""
-                       }
-    }
-   
-4. Create form: medical record
-
-   - form name: medical_record
-   
-   - code::
-
-    {
-          "title" : "Add Medical Record",
-          "data"  : [
-                      {
-                        "table"     : "records",
-                        "column"    : "patient_id",
-                        "label"     : "Patient",
-                        "required"  : 1,
-                        "reference" : "select id as a, id || ' - ' || first_name || ' ' || last_name || ' - ' || date_of_birth as b from patients order by first_name asc" 
-                      },
-                      {
-                        "table"     : "records",
-                        "column"    : "record",
-                        "label"     : "Record",
-                        "required"  : 1
-                      },
-                      {
-                        "table"     : "records",
-                        "column"    : "user",
-                        "label"     : "User",
-                        "required"  : 1,
-                        "readonly"  : 1,
-                        "default"   : ["sqliteboy_x_user"]
-                      }
-                    ],
-          "security" : {
-                         "run" : ""
-                       }
-    }
-
-5. Create report: patient medical record
-
-   - report name: patient_medical_record
-   
-   - code::
-
-    {
-      "title" : "Patient Medical Record",
-      "header": ["date_time", "user", "record"],
-      "sql"   : "select date_time, user, record from records where patient_id=$patient_id order by date_time asc",
+```json
+{
+      "title" : "Patient Registration",
       "data"  : [
                   {
-                    "key"       : "patient_id",
-                    "label"     : "Patient",
-                    "reference" : "select id as a, id || ' - ' || first_name || ' ' || last_name || ' - ' || date_of_birth as b from patients order by first_name asc" 
+                    "table"     : "patients",
+                    "column"    : "first_name",
+                    "label"     : "First Name",
+                    "required"  : 1
+                  },
+                  {
+                    "table"     : "patients",
+                    "column"    : "last_name",
+                    "label"     : "Last Name",
+                    "required"  : 1
+                  },
+                  {
+                    "table"     : "patients",
+                    "column"    : "date_of_birth",
+                    "label"     : "Date of Birth (YYYY-MM-DD)",
+                    "required"  : 1
+                  },
+                  {
+                    "table"     : "patients",
+                    "column"    : "image",
+                    "label"     : "Photo/Image"
+                  },
+                  {
+                    "table"     : "patients",
+                    "column"    : "note",
+                    "label"     : "Note"
                   }
                 ],
       "security" : {
                      "run" : ""
                    }
-    }
+}
+```
+   
+4. Create form: medical record
+
+   - form name: medical_record
+   
+   - code:
+
+```json
+{
+      "title" : "Add Medical Record",
+      "data"  : [
+                  {
+                    "table"     : "records",
+                    "column"    : "patient_id",
+                    "label"     : "Patient",
+                    "required"  : 1,
+                    "reference" : "select id as a, id || ' - ' || first_name || ' ' || last_name || ' - ' || date_of_birth as b from patients order by first_name asc" 
+                  },
+                  {
+                    "table"     : "records",
+                    "column"    : "record",
+                    "label"     : "Record",
+                    "required"  : 1
+                  },
+                  {
+                    "table"     : "records",
+                    "column"    : "user",
+                    "label"     : "User",
+                    "required"  : 1,
+                    "readonly"  : 1,
+                    "default"   : ["sqliteboy_x_user"]
+                  }
+                ],
+      "security" : {
+                     "run" : ""
+                   }
+}
+```
+
+5. Create report: patient medical record
+
+   - report name: patient_medical_record
+   
+   - code:
+
+```json
+{
+  "title" : "Patient Medical Record",
+  "header": ["date_time", "user", "record"],
+  "sql"   : "select date_time, user, record from records where patient_id=$patient_id order by date_time asc",
+  "data"  : [
+              {
+                "key"       : "patient_id",
+                "label"     : "Patient",
+                "reference" : "select id as a, id || ' - ' || first_name || ' ' || last_name || ' - ' || date_of_birth as b from patients order by first_name asc" 
+              }
+            ],
+  "security" : {
+                 "run" : ""
+               }
+}
+```
 
 6. Create users. It's always a good idea to create separate user for 
    each doctor, nurse, receptionist and cashier. All of these users 
