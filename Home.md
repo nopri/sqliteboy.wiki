@@ -6,7 +6,7 @@ Welcome to the sqliteboy wiki!
 [Tutorial: Simple Medical Record](wiki/Tutorial-simple-medical-record)
 
 
-[Tutorial: Install sqliteboy on ACRyan Playon!HD Mini2 ACRPV73800](/wiki/Tutorial-install-sqliteboy-on-ACRyan-Playon!HD-Mini2-ACRPV73800)
+[Tutorial: Install sqliteboy on ACRyan Playon!HD Mini2 ACRPV73800](wiki/Tutorial-install-sqliteboy-on-ACRyan-Playon!HD-Mini2-ACRPV73800)
 
 ***
 
