@@ -111,7 +111,6 @@ features and allow access from all:
 
 ```sh
 /opt/bin/lynx http://localhost:11738
-
 (always (a) accept cookie)
 (enable extended features)
 (quit lynx)
