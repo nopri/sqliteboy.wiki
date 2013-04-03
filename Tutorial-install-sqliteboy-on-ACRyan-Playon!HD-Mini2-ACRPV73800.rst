@@ -1,19 +1,21 @@
 Tutorial: Install SQLiteBoy on ACRyan Playon!HD Mini2 ACRPV73800
 ======================================================================
 In this tutorial, we will install SQLiteBoy on ACRyan Playon!HD Mini2 
-ACRPV73800. This is a great Media Player from A.C Ryan 
+ACRPV73800. This is a great Media Player from ACRyan 
 (http://acryan.com/sg/buy-now/5-playonhd-mini-2.html). It is based on Linux 
-(MIPS). Thanks to AC Ryan to let the telnet server running!
+(MIPS). Thanks to ACRyan to let the telnet server running!
 
-You will need 1 USB Flash Disk (1 GB recommended), because there is not 
+You will need 1 USB Flash Disk (1GB+ recommended), because there is not 
 enough free space on the device to install Python. The USB Flash Disk 
 must be formatted as EXT3 (let's assume first partition). You can choose 
 to do it from Playon (fdisk and mkfs.ext3 are installed, reboot 
 is needed), but it would be easier to do it from another linux system. 
 
-1. Plug the formatted USB Flash Disk into Playon. Turn Playon on. 
+1. Plug the formatted USB Flash Disk into Playon. 
+Turn Playon on. 
 
-2. Make sure that Playon is connected to the Internet.
+2. Make sure that Playon is connected to the 
+Internet.
 
 3. You need to know the IP Address of Playon. Then, telnet to PlayOn 
 and login as root. By default, there is no password (we will set it). 
@@ -75,19 +77,22 @@ cd /opt
 rmdir temp
 ```
 
-7. Update packages
+7. Update 
+packages
 
 ```sh
 /opt/bin/ipkg update
 ```
 
-8. Install packages
+8. Install 
+packages
 
 ```sh
 /opt/bin/ipkg install openssl python27 py27-setuptools git lynx
 ```
 
-9. Install web.py (using easy_install)
+9. Install web.py 
+(using easy_install)
 
 ```sh
 /opt/bin/easy_install-2.7 web.py
@@ -127,7 +132,8 @@ exit
 
 Back to main telnet session. Press Ctrl-C to quit SQLiteBoy server. 
 
-11. Automatically run SQLiteBoy on system boot. 
+11. Automatically run SQLiteBoy 
+on system boot. 
 
 ```sh
 cd /usr/local/etc/
@@ -144,7 +150,11 @@ vi rcS
 
 ```
 
-12. Set root password. Replace "password" with "real password". 
+12. Set root password. Replace "password" with "real password". Please 
+note that on some firmware versions (probably newer), we could not remount 
+root fs rw and use passwd to modify root password. In my case, since 
+/etc/passwd is a symlink to /usr/local/etc/passwd, we can use openssl to 
+generate the password, and manually edit the actual file. 
 
 ```sh
 echo "password" | /opt/bin/openssl passwd -1 -stdin
