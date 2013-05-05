@@ -31,6 +31,9 @@ Screenshots
 [[shot/edit.png|frame|width=850px|alt=Edit]]
 
 ***
+[[shot/csv.png|frame|width=850px|alt=CSV]]
+
+***
 [[shot/x_form_edit.png|frame|width=850px|alt=Form Edit (Extended)]]
 
 ***
@@ -49,7 +52,25 @@ Screenshots
 [[shot/x_users.png|frame|width=850px|alt=Users (Extended)]]
 
 ***
+[[shot/x_files.png|frame|width=850px|alt=Files (Extended)]]
+
+***
+[[shot/x_notes.png|frame|width=850px|alt=Notes (Extended)]]
+
+***
+[[shot/x_page.png|frame|width=850px|alt=Page (Extended)]]
+
+***
+[[shot/x_calculator.png|frame|width=850px|alt=Calculator (Extended)]]
+
+***
+[[shot/x_system.png|frame|width=850px|alt=System (Extended)]]
+
+***
 [[shot/x_hosts.png|frame|width=850px|alt=Hosts (Extended)]]
+
+***
+[[shot/x_backup.png|frame|width=850px|alt=Backup (Extended)]]
 
 ***
 [[shot/column.png|frame|width=850px|alt=Column]]
