@@ -49,6 +49,9 @@ Screenshots
 [[shot/x_report_run_2.png|frame|width=850px|alt=Report Run Result (Extended)]]
 
 ***
+[[shot/x_report_run_3.png|frame|width=850px|alt=Report Run Result Printer Friendly (Extended)]]
+
+***
 [[shot/x_users.png|frame|width=850px|alt=Users (Extended)]]
 
 ***
@@ -67,6 +70,12 @@ Screenshots
 [[shot/x_system.png|frame|width=850px|alt=System (Extended)]]
 
 ***
+[[shot/x_scripts_1.png|frame|width=850px|alt=Scripts (Extended)]]
+
+***
+[[shot/x_scripts_2.png|frame|width=850px|alt=Scripts Detail (Extended)]]
+
+***
 [[shot/x_hosts.png|frame|width=850px|alt=Hosts (Extended)]]
 
 ***
@@ -74,6 +83,15 @@ Screenshots
 
 ***
 [[shot/column.png|frame|width=850px|alt=Column]]
+
+***
+[[shot/copy.png|frame|width=850px|alt=Copy]]
+
+***
+[[shot/vacuum.png|frame|width=850px|alt=Vacuum]]
+
+***
+[[shot/empty.png|frame|width=850px|alt=Empty]]
 
 ***
 [[shot/rename.png|frame|width=850px|alt=Rename]]
