@@ -134,58 +134,61 @@ SQLiteBoy mendukung berbagai operasi pengaturan database berikut,
 tanpa perlu mengaktifkan extended feature. 
 
 - Browse: menampilkan isi tabel dengan dukungan sorting pada nama 
-kolom (asc/desc), dengan limit pada jumlah baris yang ingin 
-ditampilkan. Anda dapat memilih lebih dari satu baris (multiple 
-selection), di mana baris-baris terpilih dapat dihapus atau diedit 
-sekaligus. Baris-baris yang terpilih akan dimaintain dalam session, 
-sehingga Anda tidak harus memilih ulang apabila Anda perlu melakukan 
-operasi lain terlebih dahulu. Bagaimana kalau terdapat data BLOB dalam 
-tabel? SQLiteBoy akan coba untuk mendeteksi, dan menyediakan link 
-download (raw data). 
+  kolom (asc/desc), dengan limit pada jumlah baris yang ingin 
+  ditampilkan. Anda dapat memilih lebih dari satu baris (multiple 
+  selection), di mana baris-baris terpilih dapat dihapus atau diedit 
+  sekaligus. Baris-baris yang terpilih akan dimaintain dalam session, 
+  sehingga Anda tidak harus memilih ulang apabila Anda perlu melakukan 
+  operasi lain terlebih dahulu. Bagaimana kalau terdapat data BLOB dalam 
+  tabel? SQLiteBoy akan coba untuk mendeteksi, dan menyediakan link 
+  download (raw data). 
 
 - Create: membuat tabel dengan cara mudah. Untuk setiap kolom, Anda 
-bisa menentukan tipe, nilai default dan apakah merupakan primary key. 
-Nilai default bisa konstan ataupun non-konstan (seperti current_time, 
-current_timestamp). Jumlah primary key bisa lebih dari satu.  
+  bisa menentukan tipe, nilai default dan apakah merupakan primary key. 
+  Nilai default bisa konstan ataupun non-konstan (seperti current_time, 
+  current_timestamp). Jumlah primary key bisa lebih dari satu.  
 
 - Query: menjalankan perintah SQL. Output dari perintah akan 
-ditampilkan secara otomatis dalam format yang bersesuaian. Sebagai 
-contoh, output dari perintah select akan ditampilkan dalam bentuk 
-tabel. Sementara, output dari perintah insert akan ditampilkan sebagai 
-bilangan apa adanya. Tentu saja, apabila terdapat kesalahan dalam 
-perintah, pesan kesalahan juga akan ditampilkan. 
+  ditampilkan secara otomatis dalam format yang bersesuaian. Sebagai 
+  contoh, output dari perintah select akan ditampilkan dalam bentuk 
+  tabel. Sementara, output dari perintah insert akan ditampilkan sebagai 
+  bilangan apa adanya. Tentu saja, apabila terdapat kesalahan dalam 
+  perintah, pesan kesalahan juga akan ditampilkan. 
 
 - Insert: menambahkan data ke dalam tabel. Apabila suatu kolom 
-memiliki nilai default, maka informasi ini akan ditampilkan (Anda 
-dapat memasukkan nilai sendiri, atau menggunakan default value 
-tersebut). Khusus untuk kolom bertipe BLOB, maka secara otomatis, 
-input berupa file upload akan ditampilkan. 
+  memiliki nilai default, maka informasi ini akan ditampilkan (Anda 
+  dapat memasukkan nilai sendiri, atau menggunakan default value 
+  tersebut). Khusus untuk kolom bertipe BLOB, maka secara otomatis, 
+  input berupa file upload akan ditampilkan. 
 
 - Edit/Update: mengedit atau mengupdate data dalam tabel. Ini berlaku 
-untuk satu atau banyak baris. Sama seperti pada insert, edit/update 
-dapat pula bekerja dengan nilai default dan kolom bertipe BLOB (upload 
-dan download).
+  untuk satu atau banyak baris. Sama seperti pada insert, edit/update 
+  dapat pula bekerja dengan nilai default dan kolom bertipe BLOB (upload 
+  dan download).
 
 - Column: menambahkan kolom pada tabel, lengkap dengan tipe dan nilai 
-default. Anda dapat menambahkan beberapa kolom sekaligus. SQLite tidak 
-mendukung penghapusan/modifikasi kolom (setidaknya, pada saat program 
-ini dikembangkan). 
+  default. Anda dapat menambahkan beberapa kolom sekaligus. SQLite tidak 
+  mendukung penghapusan/modifikasi kolom (setidaknya, pada saat program 
+  ini dikembangkan). 
 
-- Rename: mengubah nama tabel 
+- Rename: mengubah nama 
+  tabel 
 
-- Empty: mengosongkan isi tabel, tanpa menghapus tabel
+- Empty: mengosongkan isi tabel, 
+  tanpa menghapus tabel
 
-- Drop: menghapus tabel dan isinya
+- Drop: menghapus tabel dan 
+  isinya
 
 - CSV: ekspor tabel ke file CSV, yang nantinya dapat dibuka, diantaranya
-dengan spreadsheet seperti Microsoft Excel atau Apache OpenOffice Calc
+  dengan spreadsheet seperti Microsoft Excel atau Apache OpenOffice Calc
 
 - Copy: mengopi isi tabel satu ke tabel lainnya, apabila terdapat kolom
-yang identik (nama dan tipe). Apabila diperlukan, Anda dapat mengosongkan
-isi tabel tujuan terlebih dahulu (empty). 
+  yang identik (nama dan tipe). Apabila diperlukan, Anda dapat mengosongkan
+  isi tabel tujuan terlebih dahulu (empty). 
 
 - Vacuum: melakukan operasi vacuum pada database, yang akan membangun 
-ulang keseluruhan database. 
+  ulang keseluruhan database. 
 
 
 Beberapa screenshot:
@@ -265,26 +268,26 @@ Namun, sebagai gambaran, berikut adalah dua contoh sintaks form:
 Contoh sederhana:
 ```json
 {
-  "title" : "My Form (Simple)",
-  "info"  : "Form Information",
-  "data"  : [
-              {
-                "table"     : "table1",
-                "column"    : "a"
-              },
-              {
-                "table"     : "table1",
-                "column"    : "d"
-              },
-              {
-                "table"     : "table1",
-                "column"    : "f"
-              }
-            ],
-  "security" : {
-                 "run" : ""
-               }
-}
+      "title" : "My Form (Simple)",
+      "info"  : "Form Information", 
+      "data"  : [
+                  {
+                    "table"     : "table1",
+                    "column"    : "a"
+                  },
+                  {
+                    "table"     : "table1",
+                    "column"    : "d"
+                  },
+                  {
+                    "table"     : "table1",
+                    "column"    : "f"
+                  }
+                ],
+      "security" : {
+                     "run" : ""
+                   }
+    }
 ```
 
 Contoh yang lebih kompleks:
@@ -425,6 +428,32 @@ Namun, sebagai gambaran, berikut adalah contoh sintaks report:
                 "constraint": ["sqliteboy_as_integer", 1, "> 0", "e must be integer"]
               }
             ],
+  "headers"  : [
+                  [
+                      ["files.image", "31", {}],
+                      ["", "My Report", {}]
+                  ],
+                  [
+                      ["", "Date/Time", {}],
+                      ["sql", "select sqliteboy_time3(sqliteboy_time()) as a", {}]
+                  ],
+                  [
+                      ["", "User", {}],
+                      ["sql", "select sqliteboy_x_user() as a", {}]
+                  ],
+                  [
+                      ["", "column a equals", {}],
+                      ["sql", "select $input_a_a as a", {}]
+                  ],
+                  [
+                      ["", "e (as integer) >", {}],
+                      ["sql", "select $a_e as a", {}]
+                  ],
+                  [
+                      ["", "Rows", {}],
+                      ["sql", "select $result_row_count as a", {}]
+                  ]
+               ],
   "security" : {
                  "run" : ""
                }
@@ -554,7 +583,8 @@ Seperti disebutkan sebelumnya, apabila Anda menggunakan Microsoft Windows
 dan aplikasi standalone / portable sqliteboy.exe, Anda cukup klik ganda pada
 sqliteboy.exe untuk menjalankan program. Akan tetapi, apabila Anda ingin 
 mengatur port (default adalah 11738) atau lainnya, jalankanlah sesuai 
-pola berikut:
+pola berikut
+::
 
     sqliteboy.exe <database_file> [port]
     
@@ -570,7 +600,8 @@ pola berikut:
     menjalankan di background. Gunakanlah /dev/null sebagai LOGFILE
     apabila Anda tidak memerlukan log program.)
 
-Contoh:
+Contoh
+::
 
     sqliteboy.exe a.db
     sqliteboy.exe a.db 8000
