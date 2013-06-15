@@ -65,7 +65,7 @@ di sistem. SQLiteBoy hanya terdiri dari satu file script python. Python
 sendiri tersedia untuk Windows, Mac dan Linux. Bahkan, di kedua sistem 
 yang disebutkan terakhir, python umumnya telah tersedia secara default.
 
-[[shot/home.png|frame|width=850px|alt=Home]]
+[[shot/home.png|frame|alt=Home]]
 
 
 SQLite dan SQLiteBoy
@@ -192,11 +192,11 @@ tanpa perlu mengaktifkan extended feature.
 
 
 Beberapa screenshot:
-[[shot/browse.png|frame|width=850px|alt=Browse]]
-[[shot/query.png|frame|width=850px|alt=Query]]
-[[shot/create.png|frame|width=850px|alt=Create Table]]
-[[shot/insert.png|frame|width=850px|alt=Insert]]
-[[shot/edit.png|frame|width=850px|alt=Edit]]
+[[shot/browse.png|frame|alt=Browse]]
+[[shot/query.png|frame|alt=Query]]
+[[shot/create.png|frame|alt=Create Table]]
+[[shot/insert.png|frame|alt=Insert]]
+[[shot/edit.png|frame|alt=Edit]]
 
 
 User-defined function
@@ -268,25 +268,25 @@ Namun, sebagai gambaran, berikut adalah dua contoh sintaks form:
 Contoh sederhana:
 ```json
 {
-      "title" : "My Form (Simple)",
-      "info"  : "Form Information", 
-      "data"  : [
-                  {
-                    "table"     : "table1",
-                    "column"    : "a"
-                  },
-                  {
-                    "table"     : "table1",
-                    "column"    : "d"
-                  },
-                  {
-                    "table"     : "table1",
-                    "column"    : "f"
-                  }
-                ],
-      "security" : {
-                     "run" : ""
-                   }
+  "title" : "My Form (Simple)",
+  "info"  : "Form Information", 
+  "data"  : [
+              {
+                "table"     : "table1",
+                "column"    : "a"
+              },
+              {
+                "table"     : "table1",
+                "column"    : "d"
+              },
+              {
+                "table"     : "table1",
+                "column"    : "f"
+              }
+            ],
+  "security" : {
+                 "run" : ""
+               }
     }
 ```
 
@@ -357,7 +357,7 @@ Contoh yang lebih kompleks:
 ```
 
 Contoh screenshot dari form yang kedua adalah:
-[[shot/x_form_run.png|frame|width=850px|alt=Form Run (Extended)]]
+[[shot/x_form_run.png|frame|alt=Form Run (Extended)]]
 
 
 Extended feature: Report
@@ -461,9 +461,9 @@ Namun, sebagai gambaran, berikut adalah contoh sintaks report:
 ```
 
 Contoh screenshot dari report tersebut adalah:
-[[shot/x_report_run_1.png|frame|width=850px|alt=Report Run Wizard (Extended)]]
-[[shot/x_report_run_2.png|frame|width=850px|alt=Report Run Result (Extended)]]
-[[shot/x_report_run_3.png|frame|width=850px|alt=Report Run Result Printer Friendly (Extended)]]
+[[shot/x_report_run_1.png|frame|alt=Report Run Wizard (Extended)]]
+[[shot/x_report_run_2.png|frame|alt=Report Run Result (Extended)]]
+[[shot/x_report_run_3.png|frame|alt=Report Run Result Printer Friendly (Extended)]]
 
 
 Extended feature: User account
@@ -475,7 +475,7 @@ admin.
 
 Setiap user yang login dapat mengganti password mereka sendiri. 
 
-[[shot/x_users.png|frame|width=850px|alt=Users (Extended)]]
+[[shot/x_users.png|frame|alt=Users (Extended)]]
 
 
 Extended feature: Files
@@ -492,7 +492,7 @@ satu tidak dapat diakses oleh user lainnya, kecuali telah dishare.
 Semua file yang telah diupload akan disimpan di dalam database. Tidak ada 
 yang disimpan pada file sistem server. 
 
-[[shot/x_files.png|frame|width=850px|alt=Files (Extended)]]
+[[shot/x_files.png|frame|alt=Files (Extended)]]
 
 
 Extended feature: Notes
@@ -503,7 +503,7 @@ sebagai SQL query (khusus admin), ataupun sebagai ekspresi calculator.
 
 Jumlah notes per user tidak dibatasi. 
 
-[[shot/x_notes.png|frame|width=850px|alt=Notes (Extended)]]
+[[shot/x_notes.png|frame|alt=Notes (Extended)]]
 
 
 Extended feature: Calculator
@@ -513,7 +513,7 @@ calculator, user dapat melakukan kalkulasi dengan ekspresi sederhana,
 dimana set karakter yang didukung adalah 0123456789.-+*/(), sepanjang
 maksimal 36 karakter. 
 
-[[shot/x_calculator.png|frame|width=850px|alt=Calculator (Extended)]]
+[[shot/x_calculator.png|frame|alt=Calculator (Extended)]]
 
 
 Extended feature: Page
@@ -525,7 +525,7 @@ dengan teks biasa, tanpa sintaks apapun.
 Pemformatan sederhana pada teks didukung. Kunjungilah situs web SQLiteBoy
 untuk referensi page. 
 
-[[shot/x_page.png|frame|width=850px|alt=Page (Extended)]]
+[[shot/x_page.png|frame|alt=Page (Extended)]]
 
 
 Extended feature: Hosts
@@ -535,7 +535,7 @@ komputer/host mana saja yang diijinkan untuk akses ke web SQLiteBoy.
 Tanpa extended feature, maka hanya komputer yang menjalankan SQLiteBoy 
 saja (local), yang diijinkan untuk akses. 
 
-[[shot/x_hosts.png|frame|width=850px|alt=Hosts (Extended)]]
+[[shot/x_hosts.png|frame|alt=Hosts (Extended)]]
 
 
 Extended feature: Scripts
@@ -550,8 +550,8 @@ dalam bentuk script, yang dapat diupload dan dijalankan oleh admin.
 Script sendiri menggunakan kode berupa JSON (http://www.json.org) dan 
 disimpan dalam satu file. 
 
-[[shot/x_scripts_1.png|frame|width=850px|alt=Scripts (Extended)]]
-[[shot/x_scripts_2.png|frame|width=850px|alt=Scripts Detail (Extended)]]
+[[shot/x_scripts_1.png|frame|alt=Scripts (Extended)]]
+[[shot/x_scripts_2.png|frame|alt=Scripts Detail (Extended)]]
 
 
 Extended feature: Backup

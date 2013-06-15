@@ -13,94 +13,94 @@ Welcome to the sqliteboy wiki!
 Screenshots
 
 ***
-[[shot/home.png|frame|width=850px|alt=Home]]
+[[shot/home.png|frame|alt=Home]]
 
 ***
-[[shot/query.png|frame|width=850px|alt=Query]]
+[[shot/query.png|frame|alt=Query]]
 
 ***
-[[shot/browse.png|frame|width=850px|alt=Browse]]
+[[shot/browse.png|frame|alt=Browse]]
 
 ***
-[[shot/create.png|frame|width=850px|alt=Create Table]]
+[[shot/create.png|frame|alt=Create Table]]
 
 ***
-[[shot/insert.png|frame|width=850px|alt=Insert]]
+[[shot/insert.png|frame|alt=Insert]]
 
 ***
-[[shot/edit.png|frame|width=850px|alt=Edit]]
+[[shot/edit.png|frame|alt=Edit]]
 
 ***
-[[shot/csv.png|frame|width=850px|alt=CSV]]
+[[shot/csv.png|frame|alt=CSV]]
 
 ***
-[[shot/x_form_edit.png|frame|width=850px|alt=Form Edit (Extended)]]
+[[shot/x_form_edit.png|frame|alt=Form Edit (Extended)]]
 
 ***
-[[shot/x_form_run.png|frame|width=850px|alt=Form Run (Extended)]]
+[[shot/x_form_run.png|frame|alt=Form Run (Extended)]]
 
 ***
-[[shot/x_report_edit.png|frame|width=850px|alt=Report Edit (Extended)]]
+[[shot/x_report_edit.png|frame|alt=Report Edit (Extended)]]
 
 ***
-[[shot/x_report_run_1.png|frame|width=850px|alt=Report Run Wizard (Extended)]]
+[[shot/x_report_run_1.png|frame|alt=Report Run Wizard (Extended)]]
 
 ***
-[[shot/x_report_run_2.png|frame|width=850px|alt=Report Run Result (Extended)]]
+[[shot/x_report_run_2.png|frame|alt=Report Run Result (Extended)]]
 
 ***
-[[shot/x_report_run_3.png|frame|width=850px|alt=Report Run Result Printer Friendly (Extended)]]
+[[shot/x_report_run_3.png|frame|alt=Report Run Result Printer Friendly (Extended)]]
 
 ***
-[[shot/x_users.png|frame|width=850px|alt=Users (Extended)]]
+[[shot/x_users.png|frame|alt=Users (Extended)]]
 
 ***
-[[shot/x_files.png|frame|width=850px|alt=Files (Extended)]]
+[[shot/x_files.png|frame|alt=Files (Extended)]]
 
 ***
-[[shot/x_notes.png|frame|width=850px|alt=Notes (Extended)]]
+[[shot/x_notes.png|frame|alt=Notes (Extended)]]
 
 ***
-[[shot/x_page.png|frame|width=850px|alt=Page (Extended)]]
+[[shot/x_page.png|frame|alt=Page (Extended)]]
 
 ***
-[[shot/x_calculator.png|frame|width=850px|alt=Calculator (Extended)]]
+[[shot/x_calculator.png|frame|alt=Calculator (Extended)]]
 
 ***
-[[shot/x_system.png|frame|width=850px|alt=System (Extended)]]
+[[shot/x_system.png|frame|alt=System (Extended)]]
 
 ***
-[[shot/x_scripts_1.png|frame|width=850px|alt=Scripts (Extended)]]
+[[shot/x_scripts_1.png|frame|alt=Scripts (Extended)]]
 
 ***
-[[shot/x_scripts_2.png|frame|width=850px|alt=Scripts Detail (Extended)]]
+[[shot/x_scripts_2.png|frame|alt=Scripts Detail (Extended)]]
 
 ***
-[[shot/x_hosts.png|frame|width=850px|alt=Hosts (Extended)]]
+[[shot/x_hosts.png|frame|alt=Hosts (Extended)]]
 
 ***
-[[shot/x_backup.png|frame|width=850px|alt=Backup (Extended)]]
+[[shot/x_backup.png|frame|alt=Backup (Extended)]]
 
 ***
-[[shot/column.png|frame|width=850px|alt=Column]]
+[[shot/column.png|frame|alt=Column]]
 
 ***
-[[shot/copy.png|frame|width=850px|alt=Copy]]
+[[shot/copy.png|frame|alt=Copy]]
 
 ***
-[[shot/vacuum.png|frame|width=850px|alt=Vacuum]]
+[[shot/vacuum.png|frame|alt=Vacuum]]
 
 ***
-[[shot/empty.png|frame|width=850px|alt=Empty]]
+[[shot/empty.png|frame|alt=Empty]]
 
 ***
-[[shot/rename.png|frame|width=850px|alt=Rename]]
+[[shot/rename.png|frame|alt=Rename]]
 
 ***
-[[shot/drop.png|frame|width=850px|alt=Drop]]
+[[shot/drop.png|frame|alt=Drop]]
 
 ***
-[[shot/x_password.png|frame|width=850px|alt=Password (Extended)]]
+[[shot/x_password.png|frame|alt=Password (Extended)]]
 
 ***
-[[shot/x_login.png|frame|width=850px|alt=Login (Extended)]]
+[[shot/x_login.png|frame|alt=Login (Extended)]]
