@@ -7,7 +7,7 @@ ACRPV73800. This is a great Media Player from ACRyan
 
 You will need 1 USB Flash Disk (1GB+ recommended), because there is not 
 enough free space on the device to install Python. The USB Flash Disk 
-must be formatted as EXT3 (let's assume first partition). You can choose 
+should be formatted as EXT3 (let's assume first partition). You can choose 
 to do it from Playon (fdisk and mkfs.ext3 are installed, reboot 
 is needed), but it would be easier to do it from another linux system. 
 

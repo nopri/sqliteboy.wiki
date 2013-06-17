@@ -9,6 +9,17 @@ database file.
 
 Please note that extended features must be activated.
 
+Please also note that you will need sqliteboy v0.88 or later in order to 
+follow this tutorial.
+
+::
+
+  This tutorial is also available as sqliteboy script. Using script, all of
+  the tables, forms and report below will be created automatically. The script
+  can be downloaded from: 
+  http://tedut.com/sqliteboy-script-medical_record.json
+  
+
 The steps below must be done as admin user (once). For everyday operation,
 forms and reports should be run by standard user (created in last step).
 
@@ -46,7 +57,7 @@ forms and reports should be run by standard user (created in last step).
 
      - patient_id: integer
 
-     - date_time: integer, default: current_timestamp
+     - date_time: integer
      
      - user: varchar
      
@@ -127,6 +138,14 @@ forms and reports should be run by standard user (created in last step).
                     "required"  : 1,
                     "readonly"  : 1,
                     "default"   : ["sqliteboy_x_user"]
+                  },
+                  {
+                    "table"     : "records",
+                    "column"    : "date_time",
+                    "label"     : "Date/Time",
+                    "required"  : 1,
+                    "readonly"  : 1,
+                    "default"   : ["sqliteboy_time3a"]
                   }
                 ],
       "security" : {
@@ -164,12 +183,13 @@ forms and reports should be run by standard user (created in last step).
    should be added as standard user. 
 
 
-[[shot2/1_patients.png|frame|width=850px|alt=Create Patients Table]]
-[[shot2/2_records.png|frame|width=850px|alt=Create Records Table]]
-[[shot2/3_f_registration.png|frame|width=850px|alt=Create Registration Form]]
-[[shot2/4_f_medical_record.png|frame|width=850px|alt=Create Medical Record Form]]
-[[shot2/5_r_patient_medical_record.png|frame|width=850px|alt=Create Patient Medical Record Report]]
-[[shot2/6_form_registration.png|frame|width=850px|alt=Registration Form]]
-[[shot2/7_form_medical_record.png|frame|width=850px|alt=Medical Record Form]]
-[[shot2/8_report_patient_medical_record_1.png|frame|width=850px|alt=Patient Medical Record Report (Wizard)]]
-[[shot2/9_report_patient_medical_record_2.png|frame|width=850px|alt=Patient Medical Record Report (Result)]]
+[[shot2/1_patients.png|frame|alt=Create Patients Table]]
+[[shot2/2_records.png|frame|alt=Create Records Table]]
+[[shot2/3_f_registration.png|frame|alt=Create Registration Form]]
+[[shot2/4_f_medical_record.png|frame|alt=Create Medical Record Form]]
+[[shot2/5_r_patient_medical_record.png|frame|alt=Create Patient Medical Record Report]]
+[[shot2/6_form_registration.png|frame|alt=Registration Form]]
+[[shot2/7_form_medical_record.png|frame|alt=Medical Record Form]]
+[[shot2/8_report_patient_medical_record_1.png|frame|alt=Patient Medical Record Report (Wizard)]]
+[[shot2/9_report_patient_medical_record_2.png|frame|alt=Patient Medical Record Report (Result)]]
+[[shot2/10_report_patient_medical_record_3.png|frame|alt=Patient Medical Record Report (Result, Printer Friendly)]]
