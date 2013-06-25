@@ -31,7 +31,10 @@ Screenshots
 [[shot/edit.png|frame|alt=Edit]]
 
 ***
-[[shot/csv.png|frame|alt=CSV]]
+[[shot/export.png|frame|alt=Export]]
+
+***
+[[shot/import.png|frame|alt=Import]]
 
 ***
 [[shot/x_form_edit.png|frame|alt=Form Edit (Extended)]]
@@ -50,6 +53,9 @@ Screenshots
 
 ***
 [[shot/x_report_run_3.png|frame|alt=Report Run Result Printer Friendly (Extended)]]
+
+***
+[[shot/x_profile.png|frame|alt=Profile (Extended)]]
 
 ***
 [[shot/x_users.png|frame|alt=Users (Extended)]]

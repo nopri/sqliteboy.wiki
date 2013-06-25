@@ -153,7 +153,8 @@ tanpa perlu mengaktifkan extended feature.
   contoh, output dari perintah select akan ditampilkan dalam bentuk 
   tabel. Sementara, output dari perintah insert akan ditampilkan sebagai 
   bilangan apa adanya. Tentu saja, apabila terdapat kesalahan dalam 
-  perintah, pesan kesalahan juga akan ditampilkan. 
+  perintah, pesan kesalahan juga akan ditampilkan. Hasil dari query,
+  apabila memungkinkan, dapat pula diekspor ke file CSV.
 
 - Insert: menambahkan data ke dalam tabel. Apabila suatu kolom 
   memiliki nilai default, maka informasi ini akan ditampilkan (Anda 
@@ -180,8 +181,12 @@ tanpa perlu mengaktifkan extended feature.
 - Drop: menghapus tabel dan 
   isinya
 
-- CSV: ekspor tabel ke file CSV, yang nantinya dapat dibuka, diantaranya
+- Export: ekspor tabel ke file CSV, yang nantinya dapat dibuka, diantaranya
   dengan spreadsheet seperti Microsoft Excel atau Apache OpenOffice Calc
+
+- Import: impor tabel dari file CSV, yang sebelumnya dibuat, diantaranya
+  dengan spreadsheet seperti Microsoft Excel atau Apache OpenOffice Calc,
+  atau dari file hasil ekspor
 
 - Copy: mengopi isi tabel satu ke tabel lainnya, apabila terdapat kolom
   yang identik (nama dan tipe). Apabila diperlukan, Anda dapat mengosongkan
@@ -478,6 +483,19 @@ Setiap user yang login dapat mengganti password mereka sendiri.
 [[shot/x_users.png|frame|alt=Users (Extended)]]
 
 
+Extended feature: Profile
+======================================================================
+Profile akan tersedia apabila extended feature diaktifkan. Dengan profile,
+setiap user bisa mengatur profile masing-masing. 
+
+Tersedia pula fitur user-defined profile, yang memungkinkan berbagai 
+custom field pada profile user (ditentukan oleh admin atau script). 
+Ini sangat berguna, sebagai contoh, apabila bekerja dalam lingkungan 
+multi-company. 
+
+[[shot/x_profile.png|frame|alt=Profile (Extended)]]
+
+
 Extended feature: Files
 ======================================================================
 Files akan tersedia apabila extended feature diaktifkan. Dengan files,
@@ -542,7 +560,7 @@ Extended feature: Scripts
 ======================================================================
 Scripts akan tersedia apabila extended feature diaktifkan. Dengan scripts,
 berbagai tabel (termasuk penambahan kolom-kolom untuk tabel yang telah ada), 
-form atau report dapat dibuat secara otomatis. 
+form, report atau profile dapat dibuat secara otomatis. 
 
 Hal ini memungkinkan solusi berbasis SQLiteBoy dapat dideploy atau dishare
 dalam bentuk script, yang dapat diupload dan dijalankan oleh admin. 
@@ -570,7 +588,10 @@ akan selalu merupakan satu file python: sqliteboy.py.
 Tampilan/template builtin juga diusahakan agar dapat berjalan di berbagai 
 browser. Template tersebut menggunakan HTML5 dan minim JavaScript, yang 
 hanya digunakan untuk toggle select all dan konfirmasi penghapusan 
-baris terpilih. Anda, tentu saja bisa membangun template sendiri, dengan 
+baris terpilih. Template ini datang dengan beberapa style (warna dan 
+lainnya), yang dapat Anda pilih sesuai selera. 
+
+Anda, tentu saja bisa membangun template sendiri, dengan 
 membuat file sqliteboy.html di direktori aktif (contoh template bisa 
 dimulai dari variabel T_BASE). 
 
