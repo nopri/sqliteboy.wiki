@@ -9,6 +9,7 @@ Function signature for python handler of form/report:
     form_<form_name>(user, db, parsed, user_data, data)
 
     report_<report_name>(user, db, parsed, user_data, data)
+    
 ```
 
 We will use last argument: `data`. For another arguments, please read 
@@ -28,6 +29,7 @@ Returned value is also a dictionary (key: user-defined function name).
 ```python
 
     number_to_words = udf.get('sqliteboy_number_to_words')
+
     print number_to_words('-123456789123456789123456789.123456789', 'en1')
     
 ```
