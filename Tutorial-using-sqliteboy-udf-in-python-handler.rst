@@ -3,7 +3,7 @@ Tutorial: Using SQLiteBoy UDF in Python Handler
 In this tutorial, we will use SQLiteBoy user-defined functions in 
 python handler of form/report.
 
-This is the function signature for python handler of form/report:
+Function signature for python handler of form/report:
 ```python
 
     form_<form_name>(user, db, parsed, user_data, data)
@@ -11,11 +11,11 @@ This is the function signature for python handler of form/report:
     report_<report_name>(user, db, parsed, user_data, data)
 ```
 
-We will use last argument: data. For another arguments, please read 
+We will use last argument: `data`. For another arguments, please read 
 PYTHON HANDLER REFERENCE in SQLiteBoy Documentation. 
 
 To get reference to all SQLiteBoy user-defined functions, please get 
-udf key in data (dictionary). 
+`udf` key in data (dictionary). 
 
 ```python
     
