@@ -8,6 +8,8 @@ Welcome to the sqliteboy wiki!
 
 [Tutorial: Install sqliteboy on ACRyan Playon!HD Mini2 ACRPV73800](wiki/Tutorial-install-sqliteboy-on-ACRyan-Playon!HD-Mini2-ACRPV73800)
 
+
+[Tutorial: Using sqliteboy udf in python handler](wiki/Tutorial-using-sqliteboy-udf-in-python-handler)
 ***
 
 Screenshots
