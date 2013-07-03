@@ -3,13 +3,12 @@ Tutorial: Create a new partner in OpenERP
 In this tutorial, we will create a new partner in OpenERP, using 
 SQLiteBoy form as frontend. 
 
-If you are using Standalone Windows Application (http://tedut.com/sqliteboy.exe), 
-you can double-click sqliteboy.exe from Windows Explorer and choose/create 
-database file. Python installation is needed, because we need to import
-xmlrpclib module, which is not bundled in sqliteboy.exe (this is because
-sqliteboy it self does not need xmlrpclib). 
+Please note that we need to use sqliteboy.py (source code; not sqliteboy.exe) 
+in order to follow this tutorial. This is because we need to import xmlrpclib 
+module which is not bundled in sqliteboy.exe. SQLiteBoy it self does not need 
+xmlrpclib. 
 
-Please note that extended features must be activated.
+Please also note that extended features must be activated.
 
 1. Create table: partner
 
@@ -39,7 +38,7 @@ Please note that extended features must be activated.
                     "required"  : 1
                   }
                 ],
-      "message": ["Error: $result", "Error: $result", "OK, Partner ID: $result"],
+      "message": ["Error: $result", "Error: $result", "OK, Partner ID: $python_handler"],
       "security" : {
                      "run" : ""
                    }
@@ -58,8 +57,8 @@ def form_add_partner(user, db, parsed, form_data, data):
     server = 'http://localhost:8069'
     server_common = '%s/xmlrpc/common' %(server)
     server_object = '%s/xmlrpc/object' %(server)
-    user = 'demo'
-    password = 'demo'
+    user = 'admin'
+    password = 'admin'
     db = 'test1'
     #
     #
