@@ -24,7 +24,9 @@ To get reference to all SQLiteBoy user-defined functions, please get
     
 ```
 
-Returned value is also a dictionary (key: user-defined function name).
+What we get is also a dictionary (key: user-defined function name). 
+
+The example below shows how to work with `sqliteboy_number_to_words` function. 
 
 ```python
 
