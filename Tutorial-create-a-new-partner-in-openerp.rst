@@ -10,6 +10,8 @@ xmlrpclib.
 
 Please also note that extended features must be activated.
 
+(Tested: OpenERP 6.1.1 / Windows 7 32-bit)
+
 1. Create table: partner
 
    - number of columns: 2

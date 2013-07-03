@@ -10,6 +10,9 @@ Welcome to the sqliteboy wiki!
 
 
 [Tutorial: Using sqliteboy udf in python handler](wiki/Tutorial-using-sqliteboy-udf-in-python-handler)
+
+
+[Tutorial: Create a new partner in OpenERP](wiki/Tutorial-create-a-new-partner-in-openerp)
 ***
 
 Screenshots
