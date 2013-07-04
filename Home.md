@@ -13,6 +13,9 @@ Welcome to the sqliteboy wiki!
 
 
 [Tutorial: Create a new partner in OpenERP](wiki/Tutorial-create-a-new-partner-in-openerp)
+
+
+[Tutorial: Search partners in OpenERP](wiki/Tutorial-search-partners-in-openerp)
 ***
 
 Screenshots
