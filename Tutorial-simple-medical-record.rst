@@ -183,13 +183,13 @@ forms and reports should be run by standard user (created in last step).
    should be added as standard user. 
 
 
-[[shot2/1_patients.png|frame|width=850px|alt=Create Patients Table]]
-[[shot2/2_records.png|frame|width=850px|alt=Create Records Table]]
-[[shot2/3_f_registration.png|frame|width=850px|alt=Create Registration Form]]
-[[shot2/4_f_medical_record.png|frame|width=850px|alt=Create Medical Record Form]]
-[[shot2/5_r_patient_medical_record.png|frame|width=850px|alt=Create Patient Medical Record Report]]
-[[shot2/6_form_registration.png|frame|width=850px|alt=Registration Form]]
-[[shot2/7_form_medical_record.png|frame|width=850px|alt=Medical Record Form]]
-[[shot2/8_report_patient_medical_record_1.png|frame|width=850px|alt=Patient Medical Record Report (Wizard)]]
-[[shot2/9_report_patient_medical_record_2.png|frame|width=850px|alt=Patient Medical Record Report (Result)]]
-[[shot2/10_report_patient_medical_record_3.png|frame|width=850px|alt=Patient Medical Record Report (Result, Printer Friendly)]]
+[[shot2/1_patients.png|frame|alt=Create Patients Table]]
+[[shot2/2_records.png|frame|alt=Create Records Table]]
+[[shot2/3_f_registration.png|frame|alt=Create Registration Form]]
+[[shot2/4_f_medical_record.png|frame|alt=Create Medical Record Form]]
+[[shot2/5_r_patient_medical_record.png|frame|alt=Create Patient Medical Record Report]]
+[[shot2/6_form_registration.png|frame|alt=Registration Form]]
+[[shot2/7_form_medical_record.png|frame|alt=Medical Record Form]]
+[[shot2/8_report_patient_medical_record_1.png|frame|alt=Patient Medical Record Report (Wizard)]]
+[[shot2/9_report_patient_medical_record_2.png|frame|alt=Patient Medical Record Report (Result)]]
+[[shot2/10_report_patient_medical_record_3.png|frame|alt=Patient Medical Record Report (Result, Printer Friendly)]]
