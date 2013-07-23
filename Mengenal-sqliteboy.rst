@@ -141,7 +141,8 @@ tanpa perlu mengaktifkan extended feature.
   sehingga Anda tidak harus memilih ulang apabila Anda perlu melakukan 
   operasi lain terlebih dahulu. Bagaimana kalau terdapat data BLOB dalam 
   tabel? SQLiteBoy akan coba untuk mendeteksi, dan menyediakan link 
-  download (raw data). 
+  download (raw data). Isi table dapat pula ditampilkan dalam halaman-halaman
+  agar tidak diload sekaligus (jumlah baris per halaman dapat diatur).
 
 - Create: membuat tabel dengan cara mudah. Untuk setiap kolom, Anda 
   bisa menentukan tipe, nilai default dan apakah merupakan primary key. 
