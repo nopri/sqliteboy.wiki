@@ -410,10 +410,10 @@ dari satu baris, dan untuk setiap barisnya, bisa lebih dari satu kolom.
 Header dan footer dapat berisikan teks statik, hasil dari query, gambar 
 dan lainnya. 
 
-Saat ini, format output report adalah HTML, namun tersedia pula versi 
-printer friendly dari hasil laporan, yang siap diprint tanpa adanya menu 
-program. Di masa depan, mari kita tambahkan format seperti PDF, CSV 
-dan lainnya.
+Saat ini, format report yang didukung adalah HTML (default) dan CSV. 
+Untuk HTML, tersedia pula versi printer friendly dari hasil laporan, 
+yang siap diprint tanpa adanya menu program. Di masa depan, mari kita 
+tambahkan format PDF.
 
 Seperti pada form, kita bisa membatasi user mana saja yang boleh 
 menjalankan suatu report, dengan pengaturan keamanan sederhana. 
