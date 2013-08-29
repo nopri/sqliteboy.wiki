@@ -46,7 +46,7 @@ kebutuhan yang spesifik.
 Tapi, barangkali Anda ingin memberikan kesempatan kepada SQLiteBoy. 
 Apabila Anda menggunakan Microsoft Windows, Anda bisa gunakan aplikasi 
 standalone / portable / yang dapat dijalankan dari USB Flash Disk: 
-http://tedut.com/sqliteboy.exe (satu file program +/- 4 MB; tidak ada 
+http://tedut.com/sqliteboy.exe (satu file program +/- 5 MB; tidak ada 
 instalasi apapun yang perlu dilakukan di sistem Anda; dapat dijalankan 
 oleh user biasa). Cara pakainya juga sangat mudah: cukup klik ganda 
 sqliteboy.exe dari Windows Explorer dan dialog untuk memilih file 
@@ -410,10 +410,8 @@ dari satu baris, dan untuk setiap barisnya, bisa lebih dari satu kolom.
 Header dan footer dapat berisikan teks statik, hasil dari query, gambar 
 dan lainnya. 
 
-Saat ini, format report yang didukung adalah HTML (default) dan CSV. 
-Untuk HTML, tersedia pula versi printer friendly dari hasil laporan, 
-yang siap diprint tanpa adanya menu program. Di masa depan, mari kita 
-tambahkan format PDF.
+Format report yang didukung adalah: PDF, HTML, HTML (printer friendly) 
+dan CSV. 
 
 Seperti pada form, kita bisa membatasi user mana saja yang boleh 
 menjalankan suatu report, dengan pengaturan keamanan sederhana. 
