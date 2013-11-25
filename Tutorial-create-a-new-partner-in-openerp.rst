@@ -6,7 +6,7 @@ SQLiteBoy form as frontend.
 Please note that we need to use sqliteboy.py (source code; not sqliteboy.exe) 
 in order to follow this tutorial. This is because we need to import xmlrpclib 
 module which is not bundled in sqliteboy.exe. SQLiteBoy it self does not need 
-xmlrpclib. 
+xmlrpclib. Update: as of v1.38, xmlrpclib is included in sqliteboy.exe.
 
 Please also note that extended features must be activated.
 

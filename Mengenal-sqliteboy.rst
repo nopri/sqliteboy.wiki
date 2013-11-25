@@ -46,7 +46,7 @@ kebutuhan yang spesifik.
 Tapi, barangkali Anda ingin memberikan kesempatan kepada SQLiteBoy. 
 Apabila Anda menggunakan Microsoft Windows, Anda bisa gunakan aplikasi 
 standalone / portable / yang dapat dijalankan dari USB Flash Disk: 
-http://tedut.com/sqliteboy.exe (satu file program +/- 5 MB; tidak ada 
+http://tedut.com/sqliteboy.exe (satu file program +/- 6 MB; tidak ada 
 instalasi apapun yang perlu dilakukan di sistem Anda; dapat dijalankan 
 oleh user biasa). Cara pakainya juga sangat mudah: cukup klik ganda 
 sqliteboy.exe dari Windows Explorer dan dialog untuk memilih file 
@@ -57,6 +57,7 @@ Ketika dijalankan, SQLiteBoy akan membuat database baru (atau membuka
 database yang sudah ada), kemudian menjalankan fungsi web server (port 
 11738 secara default), di mana selanjutnya, Anda cukup bekerja menggunakan 
 web browser (komputer, tablet, ponsel) dari manapun Anda terhubung.
+Apabila diperlukan, koneksi lewat HTTPS juga didukung.
 
 Apabila Anda memilih untuk menjalankan dari source code, maka Anda 
 hanya membutuhkan python 2.x (versi 2.6 atau yang lebih baru), dan 
@@ -633,8 +634,9 @@ pola berikut
     atau 
     
     python sqliteboy.py <database_file> [port] > LOGFILE 2>&1 &
-    (menggunakan source code, pada Linux/Bash shell, dan ingin 
-    menjalankan di background. Gunakanlah /dev/null sebagai LOGFILE
+    (menggunakan source code, sh compatible shell (dengan job control), 
+    dan ingin menjalankan di background. Apabila memungkinkan, 
+    gunakanlah /dev/null sebagai LOGFILE 
     apabila Anda tidak memerlukan log program.)
 
 Contoh
@@ -652,14 +654,14 @@ Contoh
 Open Source
 ======================================================================
 SQLiteBoy merupakan program yang dilisensikan GPL dan oleh karenanya 
-merupakan program free/open source. Anda dapat berkontribusi dalam 
-bentuk apapun, termasuk kode, dokumentasi, translasi, ide, permintaan 
-atau dana. 
+merupakan program free/open source.
 
 
 Dukungan Komersial
 ======================================================================
-Dukungan komersial (training, integrasi) disediakan oleh www.tedut.com. 
+Untuk dukungan komersial (termasuk mendaftarkan diri sebagai penyedia 
+jasa), kunjungilah: 
+https://github.com/nopri/sqliteboy/wiki/Commercial-support
 
 
 Terima kasih :)
