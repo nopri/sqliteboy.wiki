@@ -16,6 +16,9 @@ Welcome to the sqliteboy wiki!
 
 
 [Tutorial: Search partners in OpenERP](wiki/Tutorial-search-partners-in-openerp)
+
+
+[Commercial support](wiki/Commercial-support)
 ***
 
 Screenshots
