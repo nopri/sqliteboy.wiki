@@ -248,8 +248,8 @@ bentuk combo box) dan lainnya.
 Apabila user harus memilih, maka sumber data dapat berupa nilai statik 
 (python list) ataupun berupa hasil query. 
 
-Sementara, nilai default, dapat berupa nilai statik ataupun hasil dari 
-pemanggilan fungsi. 
+Sementara, nilai default, dapat berupa nilai statik, hasil dari 
+pemanggilan fungsi ataupun hasil query. 
 
 Field pada form juga mendukung event onsave, yang memungkinkan kita untuk 
 menjalankan SQL query dan menggunakan nilainya, sebelum data form 
@@ -391,8 +391,8 @@ user harus memilih (dalam bentuk combo box) dan lainnya.
 
 Sama seperti pada form, apabila user harus memilih, maka sumber data 
 dapat berupa nilai statik (python list) ataupun berupa hasil query. 
-Nilai default juga dapat berupa nilai statik ataupun hasil dari 
-pemanggilan fungsi.
+Nilai default juga dapat berupa nilai statik, hasil dari 
+pemanggilan fungsi ataupun hasil query.
 
 Sebelum laporan dikerjakan, kita juga dapat menentukan constraint, 
 agar laporan dapat dikerjakan dengan input/parameter yang dianggap 
