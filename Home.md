@@ -17,6 +17,9 @@ Welcome to the sqliteboy wiki!
 [Tutorial: Search partners in OpenERP](wiki/Tutorial-search-partners-in-openerp)
 
 
+[Tutorial: Hyperlink and Javascript in label](wiki/Tutorial-hyperlink-and-javascript-in-label)
+
+
 [Commercial support](wiki/Commercial-support)
 ***
 
