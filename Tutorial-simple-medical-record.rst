@@ -2,23 +2,12 @@ Tutorial: Simple Medical Record using SQLiteBoy
 ======================================================================
 In this tutorial, we will create a simple medical record system. 
 
-You can use existing database or create a new one. If you are using 
-Standalone Windows Application (http://tedut.com/sqliteboy.exe), you can 
-double-click sqliteboy.exe from Windows Explorer and choose/create 
-database file. 
+You can use existing database or create a new one.
 
 Please note that extended features must be activated.
 
 Please also note that you will need sqliteboy v0.88 or later in order to 
-follow this tutorial.
-
-::
-
-  This tutorial is also available as sqliteboy script. Using script, all of
-  the tables, forms and report below will be created automatically. The script
-  can be downloaded from: 
-  http://tedut.com/sqliteboy-script-medical_record.json
-  
+follow this tutorial.  
 
 The steps below must be done as admin user (once). For everyday operation,
 forms and reports should be run by standard user (created in last step).
